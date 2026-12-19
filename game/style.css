@@ -1,0 +1,53 @@
+/* Lantern Run - page shell. The game itself is one 1280x720 canvas,
+   scaled to fit the window while keeping its 16:9 frame. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #101826;
+  color: #e8eef4;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(1100px 520px at 50% -8%, #2e4a7a 0%, rgba(46, 74, 122, 0) 62%),
+    linear-gradient(180deg, #16233a 0%, #0c1322 100%);
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+}
+
+#game {
+  width: min(1280px, 97vw, calc((100vh - 70px) * 16 / 9));
+  aspect-ratio: 16 / 9;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 215, 107, 0.4);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 6px rgba(10, 16, 28, 0.65);
+  background: #2e4a7a;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+#hint {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: #aebdd0;
+  text-align: center;
+}
